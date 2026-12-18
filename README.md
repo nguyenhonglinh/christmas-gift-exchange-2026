@@ -6,6 +6,9 @@
 
 **Double Gifts – Double Joy** · *An interactive, storybook-style Christmas party invitation & RSVP web app*
 
+[**🌐 Live Demo →**](https://christmas-gift-exchange-2026-gamma.vercel.app)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://christmas-gift-exchange-2026-gamma.vercel.app)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 [![Zero Framework](https://img.shields.io/badge/UI-Vanilla_TS_%2B_SVG-e0283c?style=flat-square)](#tech-stack)
